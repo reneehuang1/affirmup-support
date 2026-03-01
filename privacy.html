@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AffirmUp — Privacy Policy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --color-bg: #F5FAF5;
+      --color-text: #1E2E22;
+      --color-text-muted: #5C7362;
+      --color-accent-soft: #A8D4B0;
+      --color-accent-deep: #3D8B4F;
+      --color-white: #FFFFFF;
+      --color-border: #D1E3D4;
+      --radius: 16px;
+      --shadow-soft: 0 2px 20px rgba(30, 46, 34, 0.06);
+      --shadow-card: 0 4px 32px rgba(30, 46, 34, 0.08);
+      --max-width: 720px;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.7;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: rgba(245, 250, 245, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--color-border);
+      transition: box-shadow 0.3s ease;
+    }
+
+    nav.scrolled { box-shadow: var(--shadow-soft); }
+
+    .nav-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-brand {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 22px;
+      color: var(--color-text);
+      text-decoration: none;
+    }
+
+    .nav-links { display: flex; gap: 28px; }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--color-text-muted);
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--color-accent-deep); }
+    .nav-links a.active { color: var(--color-accent-deep); }
+
+    .hero {
+      padding: 120px 24px 40px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -120px; left: 50%;
+      transform: translateX(-50%);
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, var(--color-accent-soft) 0%, transparent 70%);
+      opacity: 0.3;
+      pointer-events: none;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(32px, 5vw, 48px);
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      color: var(--color-text-muted);
+      font-size: 16px;
+      max-width: 460px;
+      margin: 0 auto;
+    }
+
+    section {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 40px 24px 60px;
+    }
+
+    .content-card {
+      background: var(--color-white);
+      border-radius: var(--radius);
+      border: 1px solid var(--color-border);
+      padding: 40px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .content-card h3:first-child { margin-top: 0; }
+
+    section h3 {
+      font-size: 18px;
+      font-weight: 600;
+      margin: 32px 0 10px;
+      color: var(--color-text);
+    }
+
+    section p, section li {
+      color: var(--color-text-muted);
+      font-size: 15px;
+      line-height: 1.75;
+    }
+
+    section p + p { margin-top: 14px; }
+
+    section ul {
+      list-style: none;
+      padding-left: 0;
+      margin: 12px 0;
+    }
+
+    section ul li {
+      padding-left: 20px;
+      position: relative;
+      margin-bottom: 8px;
+    }
+
+    section ul li::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 10px;
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--color-accent-soft);
+    }
+
+    section a {
+      color: var(--color-accent-deep);
+      text-decoration: none;
+    }
+
+    section a:hover { text-decoration: underline; }
+
+    footer {
+      text-align: center;
+      padding: 40px 24px 48px;
+      border-top: 1px solid var(--color-border);
+      margin-top: 20px;
+    }
+
+    .footer-brand {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+
+    footer p {
+      font-size: 13px;
+      color: var(--color-text-muted);
+      line-height: 1.7;
+    }
+
+    footer a {
+      color: var(--color-accent-deep);
+      text-decoration: none;
+    }
+
+    footer a:hover { text-decoration: underline; }
+
+    @media (max-width: 600px) {
+      .nav-links { gap: 18px; }
+      .nav-links a { font-size: 13px; }
+      .content-card { padding: 28px 22px; }
+      section { padding: 32px 20px 48px; }
+      .hero { padding: 100px 20px 32px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="privacy.html" class="nav-brand">AffirmUp</a>
+      <div class="nav-links">
+        <a href="privacy.html" class="active">Privacy</a>
+        <a href="support.html">Support</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <h1>Privacy Policy</h1>
+    <p>Last updated: February 28, 2026</p>
+  </div>
+
+  <section>
+    <div class="content-card">
+      <h3>Overview</h3>
+      <p>AffirmUp is designed with your privacy as a core principle. Your personal data stays on your device. We do not collect, store, or transmit your personal information to external servers.</p>
+
+      <h3>Data Stored on Your Device</h3>
+      <p>All of the following data is stored locally on your iPhone and is never sent to our servers:</p>
+      <ul>
+        <li>Your selected affirmation categories and daily goals</li>
+        <li>Daily progress records, streaks, and completion history</li>
+        <li>Favorited affirmations</li>
+        <li>Voice affirmation recordings and associated text</li>
+        <li>Vision board images and captions</li>
+        <li>App preferences such as theme and reminder settings</li>
+      </ul>
+
+      <h3>Device Permissions</h3>
+      <p>AffirmUp may request the following permissions, each of which is optional and can be managed in your device Settings at any time:</p>
+      <ul>
+        <li><strong>Camera</strong> — Used to take photos for your vision boards</li>
+        <li><strong>Microphone</strong> — Used to record personalized voice affirmations</li>
+        <li><strong>Photo Library</strong> — Used to select images for vision boards and save exported boards</li>
+        <li><strong>Notifications</strong> — Used to deliver your daily morning affirmation reminders</li>
+      </ul>
+
+      <h3>Third-Party Services</h3>
+      <p>AffirmUp uses the Unsplash API to provide stock images when you search for photos for your vision boards. When you perform an image search, your search query is sent to Unsplash. No personally identifiable information is shared. Unsplash's privacy policy is available at <a href="https://unsplash.com/privacy" target="_blank" rel="noopener">unsplash.com/privacy</a>.</p>
+      <p>We do not use any analytics, advertising, or tracking services.</p>
+
+      <h3>Data Sharing</h3>
+      <p>We do not sell, share, or transfer your personal data to any third parties. Since your data lives entirely on your device, we simply do not have access to it.</p>
+
+      <h3>Data Deletion</h3>
+      <p>You can delete all your data at any time by uninstalling the app from your device. This permanently removes all locally stored data including voice recordings, vision boards, and preferences.</p>
+
+      <h3>Children's Privacy</h3>
+      <p>AffirmUp does not knowingly collect personal information from children under 13. The app does not require account creation or any personal information to function.</p>
+
+      <h3>Changes to This Policy</h3>
+      <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated revision date. We encourage you to review this page periodically.</p>
+
+      <h3>Contact Us</h3>
+      <p>If you have any questions about this Privacy Policy, please reach out to us at <a href="mailto:AffirmUp.app@gmail.com">AffirmUp.app@gmail.com</a>.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-brand">AffirmUp</div>
+    <p>&copy; 2026 AffirmUp. All rights reserved.</p>
+    <p style="margin-top: 6px;"><a href="privacy.html">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="support.html">Support</a></p>
+  </footer>
+
+  <script>
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 10);
+    });
+  </script>
+
+</body>
+</html>
